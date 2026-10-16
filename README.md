@@ -53,3 +53,7 @@ cargo build --release
 ## License
 
 MIT
+
+---
+
+作者 / Author: MASAHIRO ISHIZUKA (https://github.com/aon-co-jp)
